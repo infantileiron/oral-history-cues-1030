@@ -1,0 +1,19 @@
+{
+  "command": "close-ranking",
+  "expected_generation": 1,
+  "payload": {
+    "batch": "closing-2026-12-07",
+    "batch_clips": ["OH-A", "OH-B", "OH-L", "OH-W"],
+    "batch_version": 1,
+    "rankings": {
+      "old": {"minimum_similarity": 0.45,
+              "allowed": {"viewer": ["archive"], "editor": ["archive", "desk"], "publisher": ["archive", "desk"]}},
+      "new": {"minimum_similarity": 0.92,
+              "allowed": {"viewer": ["archive"], "editor": ["archive", "desk"], "publisher": ["archive", "desk"]}}
+    },
+    "reviews": [
+      {"pair": [["OH-A", 1], ["OH-L", 1]], "decision": "duplicate"}
+    ],
+    "late_reviews": []
+  }
+}

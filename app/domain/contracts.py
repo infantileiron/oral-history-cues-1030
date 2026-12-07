@@ -20,4 +20,5 @@ POLICY = {"minimum_similarity": 0.45, "allowed": {"viewer": ["archive"], "editor
           "publisher": ["archive", "desk"]}}
 OTHER_POLICY = {**POLICY, "minimum_similarity": 0.92}
 DEMOS = [({"clip": "OH-A"}, "OH-B"), ({"clip": "OH-W"}, None), ({"clip": "unknown"}, None)]
-COMMANDS = {"resolve-pair": "复核目前版本的待处理片段配对", "revoke-clip": "撤销某片段检索许可"}
+COMMANDS = {"resolve-pair": "复核目前版本的待处理片段配对", "revoke-clip": "撤销某片段检索许可",
+            "close-ranking": "闭馆时按复核票数与余下配对领先决定次日排序版本"}
